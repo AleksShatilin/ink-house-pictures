@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <title>test 1</title>
+    </head>
+    <body>
+        <main>
+            <span>Ваш имя</span>
+            <span id="name"></span>
+            
+        </main>
+        <script>
+           let lvl = prompt('Как вас зовут ?')
+
+           console.log(lvl)
+           const element = document.getElementById("name")
+            console.log("element",element)
+            element.innerText = lvl
+        </script>
+        
+    </body>
+</html>
